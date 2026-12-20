@@ -89,6 +89,13 @@ This project is an educational prototype and is not intended for commercial use.
 - Evaluate model performance.
 - Improve audio processing.
 - Develop a web deployment version.
+- ## 📸 Application Screenshots
+
+### Home Page
+![VoiceGuard Home Page](home.png)
+
+### Analysis Result
+![VoiceGuard Analysis Result](analysis_result.png)
 
 👩‍💻 Developer
 
