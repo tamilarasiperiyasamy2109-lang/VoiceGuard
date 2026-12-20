@@ -92,7 +92,7 @@ This project is an educational prototype and is not intended for commercial use.
 - ## 📸 Application Screenshots
 
 ### Home Page
-![VoiceGuard Home Page](home.png)
+![VoiceGuard Home Page](https://github.com/tamilarasiperiyasamy2109-lang/VoiceGuard/blob/main/Screenshot%202026-12-20%20235514.png)
 
 ### Analysis Result
 ![VoiceGuard Analysis Result](analysis_result.png)
