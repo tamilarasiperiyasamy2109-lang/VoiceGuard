@@ -51,6 +51,27 @@ VoiceGuard is an experimental prototype. Its predictions are not verified proof 
 🚧 Project Status
 
 Ongoing – Development and evaluation in progress.
+🤖 Model Information
+
+- Model: XLS-R + AASIST Indic
+- Model Source: "Hugging Face" (https://huggingface.co/Hashim-Bhagad/voiceguard-xlsr-aasist-indic)
+- Input: 16 kHz mono audio
+- Input Window: 64,600 samples
+- Output: Spoof logit converted into a probability score.
+
+⚖️ Model License & Attribution
+
+The pretrained model is distributed under the CC-BY-NC-4.0 license.
+
+Model credit: Hashim-Bhagad.
+
+This project is an educational prototype and is not intended for commercial use.
+
+⚠️ Limitations
+
+- A prediction is not proof of voice identity.
+- Audio compression and background noise may affect results.
+- Further testing is required to evaluate reliability across languages and recording conditions.
 
 👩‍💻 Developer
 
