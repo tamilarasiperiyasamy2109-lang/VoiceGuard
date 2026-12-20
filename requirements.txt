@@ -1,0 +1,5 @@
+streamlit
+numpy
+librosa
+onnxruntime
+huggingface_hub
