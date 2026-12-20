@@ -72,6 +72,23 @@ This project is an educational prototype and is not intended for commercial use.
 - A prediction is not proof of voice identity.
 - Audio compression and background noise may affect results.
 - Further testing is required to evaluate reliability across languages and recording conditions.
+- ## ✨ Features
+
+- Audio recording through Streamlit.
+- AI-based voice spoof risk analysis.
+- Audio preprocessing using Librosa.
+- ONNX model inference.
+- Risk score visualization.
+- Clear analysis report.
+- User-friendly interface.
+
+## 🚧 Future Improvements
+
+- Improve detection reliability.
+- Test with different audio samples.
+- Evaluate model performance.
+- Improve audio processing.
+- Develop a web deployment version.
 
 👩‍💻 Developer
 
